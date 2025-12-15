@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Box</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input[type="text"] {
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Search Box</h2>
+
+    <form action="https://formspree.io/f/abcdwxyz" method="POST">
+        <!-- Search input -->
+        <input 
+            type="text" 
+            name="search_query" 
+            placeholder="Enter your search..."
+            required
+        >
+
+        <!-- Submit button -->
+        <button type="submit">Search</button>
+    </form>
+
+</body>
+</html>
+
